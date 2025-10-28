@@ -1,0 +1,148 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --cyan: hsl(180, 62%, 55%);
+    --red: hsl(0, 78%, 62%);
+    --orange: hsl(34, 97%, 64%);
+    --Blue: hsl(212, 86%, 64%);
+    --Grey500: hsl(234, 12%, 34%);
+    --Grey400: hsl(0, 0%, 98%);
+    --White: hsl(0, 0%, 100%);
+    --veryDarkBlue: hsl(234, 12%, 34%);
+}
+body{
+    margin: auto;
+    padding: 40px;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    background-color: var(--Grey400);
+}
+.container{
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 40px;
+    box-shadow: 0px 5px 25px 15px rgba(216, 226, 238, .75);
+    margin-bottom: 25px;
+    
+}
+@media(min-width:576px){
+    .container{
+        width: 540px;
+    }
+}
+@media(min-width:768px){
+    .container{
+        width: 720px;
+    }
+}
+@media(min-width:992px){
+    .container{
+        width: 960px;
+    }
+}
+@media(min-width:1200px){
+    .container{
+        width: 1180px;
+    }
+}
+@media(min-width:1440px){
+    .container{
+        width: 1320px;
+    }
+}
+.header{
+    text-align: center;
+    line-height: 1.6;
+    padding-top: 70px;
+}
+.header h1{
+    font-size: 35px;
+    font-weight: 300;
+    color: var(--Grey500);
+}
+.header h2{
+    font-size: 37px;
+    font-weight: 600;
+    color: var(--veryDarkBlue);
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+.header p{
+    font-size: 17px;
+    font-weight: 300;
+    color: var(--Grey500);
+    font-size: 17px;   
+    max-width: 555px;
+    margin: 0 auto;
+}
+.cards{
+    margin: auto;
+
+}
+.card{
+    background-color: var(--White);
+    border: 3px solid transparent;
+    border-radius: 10px;
+    border-color: white;
+    border-top-color: cyan;
+    box-shadow: 0px 5px 10px 1px rgba(216, 226, 238, .75);
+    padding: 29px 25px;
+    margin: 0 auto 25px auto;
+    width: 350px;
+    height: 200px;
+}
+.card h3{
+    color: var(--veryDarkBlue);
+}
+.card p{
+    color: var(--Grey500);
+    margin-top: 15px;
+    line-height: 1.6;
+    font-size: 13px;
+}
+.card img{
+    margin-top: 25px;
+    display: block;
+    margin-left: auto;
+}
+#card2{
+    border-top-color: red;
+}
+#card3{
+    border-top-color: orange;
+}
+#card4{
+    border-top-color: blue;
+}
+img{
+    width: 30px;
+    display: flex;
+    align-items: end;
+}
+@media(min-width: 768px){
+    .cards{
+        display: grid;
+        grid-template-columns: repeat(2, 350px);
+        column-gap: 25px;
+        justify-content: center;
+    }
+}
+@media(min-width: 1200px){
+    .cards{
+        margin-top: 50px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 0;
+    }
+    .cards .down{
+        transform: translateY(50%);
+    }
+}
